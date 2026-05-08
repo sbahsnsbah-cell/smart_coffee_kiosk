@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كافيين كشك - Caffeine Kiosk</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">كافيين كشك</h1>
+            <p>أفضل أنواع القهوة بجودة عالية</p>
+        </header>
+
+        <main>
+            <section class="coffee-section">
+                <h2>قائمة القهوة</h2>
+                <div class="coffee-grid">
+                    <div class="coffee-item" data-coffee="espresso" data-price="5000">
+                        <div class="coffee-image">
+                            <img src="espresso.jpg" alt="إسبريسو" class="coffee-img">
+                        </div>
+                        <h3>إسبريسو</h3>
+                        <p class="price">5000 دينار عراقي</p>
+                        <button class="add-to-cart" onclick="addToCart('espresso', 5000, 'إسبريسو')">إضافة</button>
+                    </div>
+
+                    <div class="coffee-item" data-coffee="latte" data-price="3000">
+                        <div class="coffee-image">
+                            <img src="latte.jpg" alt="لاتيه" class="coffee-img">
+                        </div>
+                        <h3>لاتيه</h3>
+                        <p class="price">3000 دينار عراقي</p>
+                        <button class="add-to-cart" onclick="addToCart('latte', 3000, 'لاتيه')">إضافة</button>
+                    </div>
+
+                    <div class="coffee-item" data-coffee="cappuccino" data-price="2500">
+                        <div class="coffee-image">
+                            <img src="cappuccino.jpg" alt="كابتشينو" class="coffee-img">
+                        </div>
+                        <h3>كابتشينو</h3>
+                        <p class="price">2500 دينار عراقي</p>
+                        <button class="add-to-cart" onclick="addToCart('cappuccino', 2500, 'كابتشينو')">إضافة</button>
+                    </div>
+
+                    <div class="coffee-item" data-coffee="mocha" data-price="4000">
+                        <div class="coffee-image">
+                            <img src="mocha.jpg" alt="موكا" class="coffee-img">
+                        </div>
+                        <h3>موكا</h3>
+                        <p class="price">4000 دينار عراقي</p>
+                        <button class="add-to-cart" onclick="addToCart('mocha', 4000, 'موكا')">إضافة</button>
+                    </div>
+
+                    <div class="coffee-item" data-coffee="americano" data-price="1500">
+                        <div class="coffee-image">
+                            <img src="americano.jpg" alt="أمريكانو" class="coffee-img">
+                        </div>
+                        <h3>أمريكانو</h3>
+                        <p class="price">1500 دينار عراقي</p>
+                        <button class="add-to-cart" onclick="addToCart('americano', 1500, 'أمريكانو')">إضافة</button>
+                    </div>
+
+                    <div class="coffee-item" data-coffee="macchiato" data-price="5000">
+                        <div class="coffee-image">
+                            <img src="macchiato.jpg" alt="ميكاتو" class="coffee-img">
+                        </div>
+                        <h3>ميكاتو</h3>
+                        <p class="price">5000 دينار عراقي</p>
+                        <button class="add-to-cart" onclick="addToCart('macchiato', 5000, 'ميكاتو')">إضافة</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cart-section">
+                <h2>سلة المشتريات</h2>
+                <div class="cart-container">
+                    <div class="cart-items" id="cartItems">
+                        <p class="empty-cart">السلة فارغة</p>
+                    </div>
+                    <div class="cart-summary">
+                        <div class="total">
+                            <span>المجموع الكلي:</span>
+                            <span id="totalPrice">0 دينار عراقي</span>
+                        </div>
+                        <button class="checkout-btn" onclick="checkout()" id="checkoutBtn" disabled>إتمام الطلب</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
